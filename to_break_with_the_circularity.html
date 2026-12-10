@@ -37,14 +37,26 @@
                 <div id="work-image" class="work-image"></div>
           
                 <h3>
-             
-Mouth calls for the waters to fall upon the earth, mouth swallows all the waters that have risen into a great flood. 
+
+Mouths call for water to fall upon the earth, mouths swallow the water that has risen into a great flood. 
 <br><br>
-The installation activates and intervenes in the rain retention basin through vocal practices of rain prayer, water rituals, 
-mythologies and realities of drought and flood. Reflecting on climate control, computational models, and human vulnerability, 
-the work calls forth traditions of negotiating with, adapting to, interpreting, and imagining water as ways of living with uncertain futures.
+‚ÄúTo Break with the Circularity‚Äù is a site-specific project that activates and intervenes different spaces 
+through vocal practices of rain prayer, water rituals, mythologies and realities of drought and flood. 
 <br><br>
-Voices / Artists / Contributers: Karthik Apparaju, Ignacio Briceno, Alejandra C√°rdenas, Shu Matsumaga, Lilac Red, Muhammad Taufiq (in alphabetical order)
+A three-channel sound installation was developed at Floating Berlin. 
+The site was built, and continues to function, as a rainwater retention basin 
+for the former Tempelhof Airport. The work responds to the site's relationship 
+with water, ecology, and climate through a spatial arrangement of voice recordings 
+and on-site field recordings. Three horn speakers were positioned around the basin, 
+creating an acoustic space in which voices emerge from multiple directions across 
+the site. The work brings together different relationships to water, allowing 
+the voices to coexist across time, space, and belief systems, in relation to one another.
+<br><br>
+Reflecting on climate control, computational models, and human vulnerability, 
+the work calls forth traditions of negotiating with, adapting to, interpreting, 
+and imagining water as ways of living with uncertain futures.
+<br><br>
+Voices / Artists / Contributors: Karthik Apparaju, Ignacio Briceno, Alejandra C√°rdenas, Shu Matsumaga, Lilac Red, Muhammad Taufiq (in alphabetical order)
 
 <br><br>
 
@@ -52,7 +64,24 @@ Voices / Artists / Contributers: Karthik Apparaju, Ignacio Briceno, Alejandra C√
 
                 </h3>
                 <div id="media" class="media"></div>
-                
+<h3>
+
+Another iteration of the work was specifically developed for Kulturraum St. Jakobi in Braunschweig.
+Two horn speakers were installed outside the church, conceived as sonic gargoyles.
+<br><br>
+Gargoyles serve the dual functions of draining rainwater from the roof through the openings in 
+their mouths and warding off evil. Churches used gargoyles as symbols of keeping evil outside, 
+warning people of the approaching apocalypse and urging them to seek salvation inside the church.
+<br><br>
+Instead of literally channeling water, the horn speakers - instruments for projecting sound into 
+public space - channel voices and choirs performing excerpts from biblical flood narratives. 
+The industrial and politically charged appearance and sound of the horn speakers transform the ancient scriptures
+into a call, a warning, and a prophecy that has never felt more present than today.
+
+<br><br>
+
+                </h3>                
+<div id="work-image2" class="work-image"></div>
             </div>
            
                 <div class="more">
@@ -87,9 +116,10 @@ Voices / Artists / Contributers: Karthik Apparaju, Ignacio Briceno, Alejandra C√
             path: '',
             title: 'To Break with the Circularity',
             year: '2026',
-            text: 'Sound Installation',
+            text: 'Site-specific Sound Installation',
             imagePaths: ['img/f.png'],
-            media: [],
+            imagePaths2: ['img/gar2.jpg', 'img/gar3.jpg'],
+            media: ['https://www.youtube.com/embed/ZcOgPr9-pLk?si=lcHQL5mUVk1s0LJI?rel=0&modestbranding=1&showinfo=0&iv_load_policy=3&controls=1'],
             w: '100%',
             h: '50vmin',
             description: ''
@@ -101,16 +131,18 @@ Voices / Artists / Contributers: Karthik Apparaju, Ignacio Briceno, Alejandra C√
         function openWork() {
             const work = document.getElementById('work');
             const workImage = document.getElementById('work-image');
+            const workImage2 = document.getElementById('work-image2');
             const Title = document.getElementById('title');
             const Year = document.getElementById('year');
             const Description = document.getElementById('description');
             const Text = document.getElementById('text');
             const Media = document.getElementById('media');
             
-            const { title, description, year, text, imagePaths, media, w, h } = images[0];
+            const { title, description, year, text, imagePaths, imagePaths2, media, w, h } = images[0];
 
             work.style.display = 'block';
             workImage.innerHTML = imagePaths.map(path => `<img src="${path}" style="width: 100%;">`).join('');
+            workImage2.innerHTML = imagePaths2.map(path => `<img src="${path}" style="width: 50%;">`).join('');
             
             if (title) Title.innerText = title;
             if (year) Year.innerText = year;
